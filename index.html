@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Something Special</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="intro-screen" class="screen">
+        <div class="content">
+            <h1>Something Special</h1>
+            <p>Awaits You</p>
+            <button onclick="showMain()">Click to Begin</button>
+        </div>
+    </div>
+
+    <div id="main-content" class="screen hidden">
+        <div class="header-icon">❤️</div>
+        <p class="subtitle">You Are My Everything</p>
+        
+<div class="letter-card">
+            <h2>A Letter From My Heart</h2>
+            <p><strong>My Dearest Love,</strong></p>
+            <p>Every day with you feels like a beautiful dream that I never want to wake up from. You are the sunshine that brightens my darkest days.</p>
+            <p>I promise to love you through every season. You are my home, my soulmate, and my greatest blessing.</p>
+            <p class="signature">With all my love,<br>Your Forever,<br>Neil Emmanuel Thomas</p>
+        </div>
+
+        <button onclick="showGallery()">Tap to See a Surprise</button>
+    </div>
+
+    <div id="gallery-screen" class="screen hidden">
+        <h1>Our Memories</h1>
+        <div class="photo-grid">
+    <img src="photo1.png" alt="How we should be">
+    <img src="photo2.png" alt="our future child">
+    <img src="photo3.png" alt="me and u <3">
+    <img src="photo4.jpeg" alt="cute photos">
+</div>
+        <button onclick="showSpecialImage()">Click for a Final Surprise! ✨</button>
+        <button onclick="showMain()">Go Back</button>
+    </div>
+
+  <div id="special-image-screen" class="screen hidden">
+    <h1>To My Favorite Person</h1>
+    <div class="large-image-container">
+        <img src="Specialforu.png" alt="Special Memory" class="hero-image">
+    </div>
+    <p class="caption">"You make every moment better."</p>
+    <button onclick="showMain()">Back to Home</button>
+</div>
+
+ <script src="script.js"></script>
+</body>
+</html>
